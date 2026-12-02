@@ -40,11 +40,13 @@ macro SvgEllipse (cx:, cy:, rx:, ry:, ...attrs)
 	end
 end
 
-ref Canva: macro(content)
+ref Canva: macro(content, Number width: 100, Number height: 100)
 	<svg\s
 		// With Tag, viewBox will be rendered as view-box
 		viewBox="0 0 100 100"\s
-		xmlns="http\:\//www.w3.org/2000/svg"
+		xmlns="http\:\//www.w3.org/2000/svg"\s
+		width="$width"\s
+		height="$height"\s
 	>
 		$content
 	</svg>
